@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:/Users/midoh/Desktop/UST/Spring/DSAI 406 MLOPS/Assignments/A5/.github/workflows\")",
+      "Bash(mkdir -p \"C:/Users/midoh/Desktop/UST/Spring/DSAI 406 MLOPS/Assignments/A5/data\")",
+      "Bash(python generate_data.py)"
+    ]
+  }
+}
