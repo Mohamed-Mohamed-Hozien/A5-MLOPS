@@ -1,0 +1,4 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = https://dagshub.com/Mohamed-Mohamed-Hozien/A5-MLOPS.dvc
